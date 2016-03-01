@@ -1,6 +1,5 @@
 [[Home|Home]]
 
-[[How we work|How-the-Working-Group-works]]
-
 - [[Tools|Tools]]
 - [[Collaboration|Collaboration]]
+- [[ISO20022 Mappings|ISO20022 Mappings]]
