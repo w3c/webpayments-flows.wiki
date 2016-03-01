@@ -28,12 +28,12 @@ Where you can set-up a subscription
 
 Note: Our "prioritized" flows are those that were submitted by Working Group participants by 7 January 2016.
 
-Flow Name | Author(s) | Reviewed By | Reviewed Against Specification|
+Flow Name | Author(s) | Reviewed By | Target Flows Modelled|
 ----------|-----------|-------------|-------------------------------|
-[Legacy Card](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments-flows/gh-pages/PaymentFlows/Card/MerchantHosted-CardPayment-Current.pml) | Matt Saxon | Manu Sporny | Web Payments CG Browser API (Manu Sporny)|
+[Legacy Card](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments-flows/gh-pages/PaymentFlows/Card/MerchantHosted-CardPayment-Current.pml) | Matt Saxon | Manu Sporny | |
 [Card with 3DS](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/Card/MerchantHosted-CardPaymentwith3DS-Current.pml) | Matt Saxon | Ian Jacobs ||
-[JIT Tokenised Card](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/Card/MerchantHosted-CardPaymentwithTokenisation-Current.pml) | Matt Saxon | Manu Sporny | Web Payments CG Browser API (Manu Sporny) |
-[SEPA Credit Transfer](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/CreditTransfer/WebInitiatedSEPACreditTransfer-Current.pml) | Cyril Vignet & Matt Saxon | Manu Sporny | Web Payments CG Browser API (Manu Sporny) |
+[JIT Tokenised Card](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/Card/MerchantHosted-CardPaymentwithTokenisation-Current.pml) | Matt Saxon | Manu Sporny | |
+[SEPA Credit Transfer](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/CreditTransfer/WebInitiatedSEPACreditTransfer-Current.pml) | Cyril Vignet & Matt Saxon | Manu Sporny | |
 [SEPA Credit Transfer via Merchant PISP](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/CreditTransfer/PISP_under_PSD2_SCT_Flows_Merchant_PISP.pml) | Fred Meignien | Matt Saxon | |
 [SEPA Credit Transfer via Shopper PISP](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/CreditTransfer/PISP_under_PSD2_SCT_Flows_Shopper_PISP.pml) | Fred Meignien | | |
 [Masterpass](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments/gh-pages/PaymentFlows/AlternativePayment/MasterPassStandardCheckout-Current.pml) |Laurent Castillo |||
