@@ -30,7 +30,8 @@ Note: Our "prioritized" flows are those that were submitted by Working Group par
 
 Flow Name | Author(s) | Reviewed By | Target Flows Modelled|
 ----------|-----------|-------------|-------------------------------|
-[Legacy Card](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments-flows/gh-pages/PaymentFlows/Card/MerchantHosted-CardPayment-Current.pml) | Matt Saxon | Manu Sporny | |
+[Legacy Card](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments-flows/gh-pages/PaymentFlows/Card/MerchantHosted-CardPayment-Current.pml) | Matt Saxon | Manu Sporny | [Payment App Returns Data]
+(http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments-flows/gh-pages/TargetFlows/Card/MerchantHosted-CardPayment-TargetWithSimpleApp.pml) |
 [Card with 3DS](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments-flows/gh-pages/PaymentFlows/Card/MerchantHosted-CardPaymentwith3DS-Current.pml) | Matt Saxon | Ian Jacobs ||
 [JIT Tokenised Card](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments-flows/gh-pages/PaymentFlows/Card/MerchantHosted-CardPaymentwithTokenisation-Current.pml) | Matt Saxon | Manu Sporny | |
 [SEPA Credit Transfer](http://www.plantuml.com/plantuml/proxy?fmt=svg&src=https://raw.githubusercontent.com/w3c/webpayments-flows/gh-pages/PaymentFlows/CreditTransfer/WebInitiatedSEPACreditTransfer-Current.pml) | Cyril Vignet & Matt Saxon | Manu Sporny | |
