@@ -1,15 +1,17 @@
-A group of members (co-ordinated by @mattsaxon) has taken on the action of documenting the real-life payment flows for different methods of payment.
+A group of members (coordinated by @mattsaxon) has taken on the action of documenting the real-life payment flows for different methods of payment.
 
 ## Objectives
 * Verify whether and how the proposals support flows in use in real life
 * Identify any enhancements to the proposed flows or API to meet real life needs
 
 ## Approach
-* Identify a set of payments flow types that should be modelled
-* Document the real-life flows currently in use in the wild 
-* Map these flows to proposed future flows for each of the 2 current WG proposals and to ISO 20022 flows and identity key pieces of data that must be passed to achieve a robust payment transaction (including support for subsequent settlement/disputes etc.)
-* Initiate process to submit these flows and messages to ISO 20022
+* Identify a set of payments flow types that should be modelled - <b>Complete</b>
+* Document the real-life flows currently in use in the wild - <b>Complete</b>
+* Map these flows to proposed future flows for the WG specification proposals 
+* Align these flows to ISO 20022 flows
+* Identity key pieces of data that must be passed to achieve a robust payment transaction (including support for subsequent settlement/disputes etc.)
 * Evaluate the resultant flows and provide recommendation/feedback to the WG
+* Initiate process to submit target flows and messages to ISO 20022
 
 ## Meetings
 15:00 UTC for 1 hour every 2 weeks. Contact mailing list for invite.
