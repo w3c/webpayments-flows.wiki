@@ -1,6 +1,7 @@
 [[Home|Home]]
 
 - [[Tools|Tools]]
+- [[Standards|Standards]]
 - [[Collaboration|Collaboration]]
 - [[ISO20022 Mappings|ISO20022 Mappings]]
 - [[Observations|Observations]]
