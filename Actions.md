@@ -10,6 +10,8 @@ The current focus is the raising of issues for FPWD (early April) based on findi
 
 3. Add Observations about the resultant Target Flows [here](https://github.com/w3c/webpayments-flows/wiki/Observations)
 
-4. If appropriate raise an issue on the API specification itself [here](https://github.com/w3c/browser-payment-api/issues)
+4. Update the Flows review matrix to point to the Target Flow here (https://github.com/w3c/webpayments-flows/wiki)
+
+5. If appropriate raise an issue on the API specification itself [here](https://github.com/w3c/browser-payment-api/issues)
 
 Note: API Specification Editors would prefer GitHub Pull Request to be submitted rather than issues, so please respect that, but it is likely that the issues that arise from Flow analysis will need discussion, so raising an issue is likely to be the right approach here.
