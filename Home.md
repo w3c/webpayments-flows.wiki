@@ -7,7 +7,7 @@ A group of members (coordinated by @mattsaxon) has taken on the action of docume
 ## Approach
 * Identify a set of payments flow types that should be modelled - <b>Complete</b>
 * Document the real-life flows currently in use in the wild - <b>Complete</b>
-* Map these flows to proposed future flows for the WG specification proposals 
+* Map these flows to proposed future flows for the WG specification proposals - <b>In Progress</b> 
 * Align these flows to ISO 20022 flows
 * Identity key pieces of data that must be passed to achieve a robust payment transaction (including support for subsequent settlement/disputes etc.)
 * Evaluate the resultant flows and provide recommendation/feedback to the WG
