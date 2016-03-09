@@ -1,16 +1,10 @@
 This page is a working page to keep track of the emerging thoughts from the Flows Tasks Force as it reviews each of the legacy flows to see how well the proposals cater for the interactions required.
 
-#3DS 1.0
-The proposed flows don't address 3DS authentication directly, although there is nothing stopping these interactions occurring outside of the proposed flows. This will obviously add complexity for merchants for integration, likely result in different experiences and be less intuitive to users. It would make sense for the WG to look to create reference implementatons either for 3DS 1.0 or the forthcoming 2.0 specification http://www.emvco.com/specifications.aspx?id=299
+#3DS & Strong Authentication
+The specification does not address authentication directly, though these interactions can be mediated outside of the API or within a custom Payment Application.
 
-#Tokenisation :ref issue [#11](https://github.com/w3c/webpayments/issues/11)
-The proposed flows don't allow for transient tokenisation of card details in their vanilla form. People are likely to be faimilar with the pre-tokenisation as used by ApplePay, where the tokens are generated in a client OS prior to payment and presented at payment time. In transient tokenisation, the token is generated when the user enters their card details at payment time. It is a mechanism to prevent PAN details transmitted on the wire to the merchant.
-
-In this situation, the tokenisation algorithm and key must to shared/exchanged with the Merchant PSP at payment time today, meaning the Merchant PSP has code running in the user-agent.
-
-One option to support this might be to allow registration of a Payment Application that supports tokenisation as part of the payment flow. This however would mean that it would not have access to the card details stored in the existing wallets, e.g. part of form fill or other PAN based wallet.
-
-Another option might be for the architecture to support a payment 'pipeline' where the primary Payment Application provides the details to a secondary Payment Application for additional processing. This might allow for different payee and payer PSPs to participate in the flow at the client side.
+#Protection :ref issue [#11](https://github.com/w3c/webpayments/issues/11)
+The specification does not address protection of card details directly, though though these details could be protected with a custom Payment Application. This would require additional payment method to be defined and supported by the merchant.
 
 #PayPal
 Many of the existing PayPal flows are not pure 'push' payments. The payment is authorised in the browser, but the execution of the payment is initiated from the merchant site using a REST, SOAP or NVP request. Therefore the merchant will need to be able to handle these types of requests themselves rather than receive a generic acknowledgement message. We will need to ensure that the flows can therefore be proxied by a Merchant PSP as the aggregator of many payment methods.
