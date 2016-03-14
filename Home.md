@@ -1,4 +1,4 @@
-A group of members (coordinated by @mattsaxon) has taken on the action of documenting the real-life payment flows for different methods of payment.
+A task force of the [Web Payments Working Group](https://github.com/w3c/webpayments/wiki) has taken on the action of documenting the real-life payment flows for different methods of payment. Questions? Contact @mattsaxon.
 
 ## Objectives
 * Verify whether and how the proposals support flows in use in real life
